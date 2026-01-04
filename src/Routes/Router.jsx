@@ -21,6 +21,8 @@ import MyBooking from "../Pages/MyBooking";
 import MyService from "../Pages/MyService";
 import AddService from "../Pages/AddService";
 import UpdateService from "../Pages/UpdateService";
+import AboutUs from "../Pages/AboutUs";
+import ContactUs from "../Pages/ContactUs";
 
 
 const router = createBrowserRouter([
@@ -46,6 +48,16 @@ const router = createBrowserRouter([
         element: <ServicePage></ServicePage>,
         loader: () => fetch("https://workly-server-two.vercel.app/services"),
         
+        hydrateFallbackElement: <Loading></Loading>,
+    },
+    {
+        path: '/about-us',
+        element: <AboutUs></AboutUs>,
+        hydrateFallbackElement: <Loading></Loading>,
+    },
+    {
+        path: '/contact-us',
+        element: <ContactUs></ContactUs>,
         hydrateFallbackElement: <Loading></Loading>,
     },
     {

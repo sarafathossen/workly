@@ -5,7 +5,7 @@ import { Outlet } from 'react-router';
 import Banner from '../Component/Banner';
 
 import { useNavigation } from 'react-router';
-import Loading from '../Pages/Loading';
+// import Loading from '../Pages/Loading';
 
 const HomeLayout = () => {
     const {state}=useNavigation()
